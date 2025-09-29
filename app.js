@@ -52,7 +52,7 @@ function generatePassword(){
 
     function copyPassword(){
         let password = output.textContent
-        if ( password && password !== "Your password will appear here"){
+        if ( password && password !== "Your password will appear here" && password !== "⚠️ Please select at least one option!"){
           navigator.clipboard.writeText(password);
          alert("✅ Password copied to clipboard!")
         } else {
@@ -63,4 +63,5 @@ function generatePassword(){
 
 
     generateBtn.addEventListener("click", generatePassword);
+
     copyBtn.addEventListener("click", copyPassword)
